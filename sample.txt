@@ -1,0 +1,21 @@
+Sample Company Handbook (fictional, for demo only)
+Leave policy: every employee gets 18 days of paid leave per year. Up to 5 unused days carry forward to the next year.
+Sick leave: 8 days of sick leave per year. A medical certificate is needed for absences longer than 2 days.
+Public holidays: the company observes 10 public holidays, and the list is shared every December.
+Parental leave: primary caregivers get 26 weeks of paid leave and secondary caregivers get 2 weeks.
+Work hours: the office is open from 9:30 AM to 6:30 PM, Monday to Friday, with a one hour lunch break.
+Remote work: employees may work from home on two days each week after informing their manager.
+Attendance: arriving after 10:15 AM more than three times in a month counts as a half day of leave.
+Probation: new employees are on probation for 3 months, followed by a confirmation review.
+Notice period: the notice period is 15 days during probation and 60 days after confirmation.
+Performance reviews: reviews happen twice a year, in April and October, and are rated on a scale of 1 to 5.
+Salary: salaries are credited on the last working day of each month.
+Reimbursement: travel bills must be submitted within 15 days with receipts and are paid with the next salary.
+Travel booking: flights must be booked at least 7 days in advance through the admin team.
+Equipment: each employee receives a laptop, which must be returned on the last working day.
+Data security: company files must not be copied to personal drives. Lost devices must be reported within 24 hours.
+Learning budget: each employee can claim up to Rs 15000 per year for courses and certifications.
+Health insurance: the company provides cover of Rs 5 lakh for the employee, spouse and children.
+Referral bonus: a bonus of Rs 20000 is paid when a referred candidate completes 6 months.
+Code of conduct: harassment of any kind is not tolerated and can be reported to the HR committee.
+Grievances: concerns raised with HR receive a response within 5 working days.
